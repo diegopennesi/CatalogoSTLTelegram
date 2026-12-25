@@ -50,5 +50,4 @@ La ricerca usa il testo e le didascalie indicizzati da Telegram e confronta i no
 
 - Il catalogo funziona sul tuo PC. Puoi passare dal **tema scuro** al **tema chiaro** con il pulsante in alto.
 - La cartella scelta è memorizzata in `%LOCALAPPDATA%\Catalogo STL\cartella.json`.
-- Credenziali, sessione e fonti Telegram salvate sono cifrate con Windows DPAPI in `%LOCALAPPDATA%\Catalogo STL\telegram.dpapi`. **Disconnetti** revoca la sessione del catalogo. Puoi revocarla anche da **Impostazioni → Dispositivi** nell’app ufficiale di Telegram.
 - Lo ZIP contiene il programma e le istruzioni. Ogni utente sceglie la propria cartella e collega il proprio account.
