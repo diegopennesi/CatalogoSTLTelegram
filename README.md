@@ -13,7 +13,7 @@ Catalogo locale per Windows. Cerca modelli STL e archivi sul disco e, se collegh
    ```
 
    Se Windows non riconosce `py`, usa `python -m pip install -r requirements.txt`.
-4. Fai doppio clic su **Avvia Catalogo STL.cmd**. Il browser si apre su [127.0.0.1:8765](http://127.0.0.1:8765/). Lascia aperta la finestra del programma mentre usi il catalogo.
+4. Estrai e usa il programma da una cartella modificabile solo dal tuo utente Windows. Fai doppio clic su **Avvia Catalogo STL.cmd** e usa la scheda aperta dal programma. Puoi ricaricarla. Se la chiudi, chiudi anche il programma e riavvialo per aprirne una nuova.
 5. Al primo avvio, scegli la cartella che contiene i modelli. Puoi usare **Sfoglia** o incollare il percorso, poi premere **Usa cartella**. Il catalogo ricorda la scelta per il tuo utente Windows.
 
 ## Cerca e apri i file sul disco
