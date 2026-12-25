@@ -9,7 +9,7 @@ Catalogo locale per Windows. Cerca modelli STL e archivi sul disco e, se collegh
 3. Apri un terminale nella cartella estratta e installa le dipendenze una volta.
 
    ```powershell
-   py -3 -m pip install -r requirements.txt
+   py -3 -m pip --isolated install --only-binary=:all: --require-hashes -r requirements.txt
    ```
 
    Se Windows non riconosce `py`, usa `python -m pip install -r requirements.txt`.
@@ -23,6 +23,10 @@ Catalogo locale per Windows. Cerca modelli STL e archivi sul disco e, se collegh
 - Passa il mouse sul nome per vedere l’anteprima grande. Se ci sono più immagini, scorrono ogni **3 secondi** con una dissolvenza. Quando mancano i JPG, il catalogo genera le anteprime dagli STL in locale.
 - Fai clic su una riga per aprire la cartella in **Esplora file** o selezionare il file o l’archivio.
 - Premi **Aggiorna indice** dopo aver aggiunto o spostato file. **Cambia cartella** permette di passare a un’altra libreria.
+
+Le anteprime locali elaborano solo i singoli file selezionati. Un archivio ZIP interno memorizzato senza compressione può essere letto direttamente. Se è compresso, il catalogo usa un temporaneo fino a **64 MiB per ZIP interno** e interrompe la scansione quando raggiunge il budget di **128 MiB per operazione**. Anche i singoli temporanei RAR sono limitati a **32 MiB per JPG** e **64 MiB per STL**. I temporanei vengono chiusi e rimossi automaticamente. I file oltre i limiti restano visibili e apribili da Esplora file.
+
+Per mostrare le anteprime RAR serve **UnRAR 7.30 o successivo**. Il catalogo lo cerca nella propria cartella o nell’installazione di WinRAR. [Download ufficiale RARLAB](https://www.rarlab.com/rar_add.htm)
 
 Per leggere le anteprime negli archivi RAR serve **UnRAR**, disponibile con WinRAR o come comando `unrar`. Puoi comunque aprire la posizione del RAR in Esplora file.
 
@@ -45,6 +49,8 @@ Per leggere le anteprime negli archivi RAR serve **UnRAR**, disponibile con WinR
 Il catalogo privilegia le foto associate al file o allo stesso album. Se mancano, cerca una foto entro cinque minuti dal messaggio, nello stesso gruppo o canale. L’etichetta **Foto vicina** indica un abbinamento per orario.
 
 La ricerca usa il testo e le didascalie indicizzati da Telegram e confronta i nomi degli ultimi 100 documenti di ogni fonte. Una foto priva di nome e didascalia può comparire come anteprima associata a un file. Se Telegram impone una pausa, il conto alla rovescia compare accanto a **Risultati Telegram**. La ricerca locale resta disponibile.
+
+Il catalogo apre gli allegati tramite il messaggio nel client Telegram. Per le anteprime carica in memoria le miniature e, quando necessario, piccoli allegati che sono essi stessi immagini. **Disconnetti** mostra l’esito della revoca e, se Telegram non la conferma, conserva la sessione per consentire un nuovo tentativo.
 
 ## Dati e preferenze
 
